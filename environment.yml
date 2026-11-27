@@ -1,0 +1,13 @@
+name: agente-datos
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pandas
+  - matplotlib
+  - jupyterlab
+  - ipykernel
+  - pip
+  - pip:
+      - google-adk
+      - python-dotenv
